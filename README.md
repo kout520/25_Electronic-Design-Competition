@@ -1,0 +1,2 @@
+# 25_Electronic-Design-Competition
+25年电子设计大赛云台追踪主控及k230视觉识别
